@@ -1,0 +1,48 @@
+.order-form-container {
+  width: 90%;
+  max-width: 450px;
+  margin: 30px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.order-form-container h2 {
+  text-align: center;
+  color: #1685d8;
+  margin-bottom: 20px;
+}
+
+.order-form-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.order-form-container label {
+  font-weight: bold;
+  color: #333;
+}
+
+.order-form-container input,
+.order-form-container select {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.order-form-container button {
+  padding: 12px;
+  background: #1685d8;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.order-form-container button:hover {
+  background: #086bb5;
+}

@@ -1,0 +1,129 @@
+.home-container {
+  text-align: center;
+  padding: 80px 20px;
+  min-height: 100vh;
+  background: #f4f7fc;
+}
+
+.home-container h1 {
+  color: #1683df;
+  font-size: 35px;
+}
+
+.home-container p {
+  color: #555;
+  font-size: 18px;
+}
+
+.home-container button {
+  background: #1683df;
+  color: white;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+/* Order Form Container */
+
+.order-container {
+  max-width: 500px;
+  margin: 30px auto;
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Order Form Heading */
+
+.order-container h2 {
+  text-align: center;
+  color: #007bff;
+  margin-bottom: 25px;
+}
+
+/* Order Form Layout */
+
+.order-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Input Fields */
+
+.order-container input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cccccc;
+  border-radius: 8px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+/* Input Focus */
+
+.order-container input:focus {
+  outline: none;
+  border-color: #007bff;
+}
+
+/* Place Order Button */
+
+.order-container button {
+  width: 100%;
+  padding: 12px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* Button Hover */
+
+.order-container button:hover {
+  background-color: #0056b3;
+}
+
+/* View Navigation Tabs */
+
+.home-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 24px auto 8px;
+}
+
+.home-container .home-tab {
+  background: #e2e8f0;
+  color: #1e293b;
+  padding: 10px 22px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.home-container .home-tab:hover {
+  background: #cbd5e1;
+}
+
+.home-container .home-tab.active {
+  background: #2563eb;
+  border-color: #2563eb;
+  color: #ffffff;
+}
+
+.home-api-error {
+  max-width: 960px;
+  margin: 16px auto;
+  padding: 12px 16px;
+  background: #fef2f2;
+  border: 1px solid #fca5a5;
+  color: #991b1b;
+  border-radius: 10px;
+  font-size: 14px;
+}

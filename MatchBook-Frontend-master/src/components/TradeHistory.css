@@ -1,0 +1,44 @@
+.trade-history-container {
+  width: 90%;
+  margin: 30px auto;
+  padding: 25px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  overflow-x: auto;
+}
+
+.trade-history-container h2 {
+  text-align: center;
+  color: #222222;
+  margin-bottom: 25px;
+}
+
+.trade-history-container table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 650px;
+}
+
+.trade-history-container th,
+.trade-history-container td {
+  padding: 14px;
+  text-align: center;
+  border-bottom: 1px solid #dddddd;
+}
+
+.trade-history-container th {
+  background-color: #e9ecef;
+  color: #222222;
+}
+
+.trade-history-container tbody tr:hover {
+  background-color: #f1f5f9;
+}
+
+@media (max-width: 600px) {
+  .trade-history-container {
+    width: 95%;
+    padding: 12px;
+  }
+}

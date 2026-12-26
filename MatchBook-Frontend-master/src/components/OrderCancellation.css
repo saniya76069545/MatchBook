@@ -1,0 +1,71 @@
+.cancellation-container {
+  width: 90%;
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.cancellation-container h2,
+.cancellation-container h3 {
+  text-align: center;
+  color: #222;
+}
+
+.cancel-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 450px;
+  margin: 25px auto;
+}
+
+.cancel-form input {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.cancel-form button {
+  padding: 12px;
+  background: #dc2626;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.cancel-form button:hover {
+  background: #b91c1c;
+}
+
+.cancel-form p {
+  text-align: center;
+  color: #16a34a;
+}
+
+.cancellation-container table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.cancellation-container th,
+.cancellation-container td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+
+.cancellation-container th {
+  background: #f1f5f9;
+}
+
+@media (max-width: 600px) {
+  .cancellation-container {
+    width: 95%;
+    padding: 12px;
+  }
+}
