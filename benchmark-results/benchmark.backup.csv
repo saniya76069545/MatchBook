@@ -1,0 +1,3 @@
+events,active_scale,engine,runs,avg_total_ms,min_total_ms,max_total_ms,avg_latency_ns,throughput_events_per_sec,avg_insertion_ns,avg_matching_ns,avg_cancellation_ns,peak_memory_mb,trades,partial_fills,cancellations,max_active_orders
+10000,1000,naive,2,18.682,17.981,19.383,1868.2,535279,1492.8,3101.3,778.3,0.27,5956,2956,1500,1008
+10000,1000,optimized,2,5.388,4.061,6.715,538.8,1855856,468.4,793.3,288.3,0.41,5956,2956,1500,1008
